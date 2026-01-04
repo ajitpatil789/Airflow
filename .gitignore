@@ -1,0 +1,47 @@
+# =====================
+# Airflow
+# =====================
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Airflow local configs
+airflow.cfg
+webserver_config.py
+
+# =====================
+# Docker
+# =====================
+.env
+docker-compose.override.yml
+
+# Docker volumes (if any)
+data/
+postgres-data/
+
+# =====================
+# Python
+# =====================
+venv/
+.env/
+.env.*
+
+# =====================
+# VS Code
+# =====================
+.vscode/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Node / Frontend (if any)
+# =====================
+node_modules/
+dist/
+build/
